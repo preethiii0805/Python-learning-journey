@@ -34,3 +34,23 @@ print("This is Day 1 of learning Python.")
 Learning, building, and growing — one step at a time.
 
 **#Python #PythonProgramming #LearningInPublic #EngineeringInKannada**
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+🐍 **Python Learning Journey – Python Basics 1**
+
+Continuing my Python programming journey!
+
+Today, I explored some fundamental concepts of Python:
+
+- Variables and variable naming rules
+- Data types (int, float, str, bool)
+- Type checking and type conversion
+- Arithmetic operators
+- Multiple variable assignment
+- Variable swapping
+
+I also practised writing Python programs for arithmetic operations and swapping two variables.
+
+Learning the fundamentals, practising consistently, and improving one step at a time. 🚀
+
+#Python #PythonProgramming #LearningInPublic #EngineeringInKannada
